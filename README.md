@@ -23,6 +23,13 @@ durations so you can see whether you're getting faster or slower over time.
 | Charts         | [Chart.js](https://chartjs.org) |
 | Routing        | Tiny custom hash router         |
 
+## Versioning
+
+Releases are git tags (`v0.1`, `v0.2`, `v0.3`, …). The version shown in
+Settings is derived from `git describe` at build time. `package.json` keeps
+the conventional `0.0.0` placeholder because the app is never published to
+npm; tags are the source of truth.
+
 ## Project layout
 
 ```

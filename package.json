@@ -1,7 +1,7 @@
 {
   "name": "walk-cycle",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.0.0",
   "type": "module",
   "description": "PWA tracker for repeated walk cycles (up / pause / down).",
   "scripts": {
