@@ -18,7 +18,7 @@ durations so you can see whether you're getting faster or slower over time.
 | Concern        | Tool                            |
 |----------------|---------------------------------|
 | Build          | [Vite](https://vitejs.dev)      |
-| PWA            | [vite-plugin-pwa](https://vite-pwa-org.netlify.app) (Workbox under the hood) |
+| PWA            | [@unplugin-pwa/vite](https://unplugin-pwa.netlify.app) (Workbox under the hood) |
 | Storage        | [idb](https://github.com/jakearchibald/idb) → IndexedDB |
 | Charts         | [Chart.js](https://chartjs.org) |
 | Routing        | Tiny custom hash router         |
