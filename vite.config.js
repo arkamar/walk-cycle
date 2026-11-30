@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
-import { VitePWA } from 'vite-plugin-pwa';
+import { VitePWA } from '@unplugin-pwa/vite';
 import { execSync } from 'child_process';
 
 const getGitVersion = () => {
@@ -26,7 +26,9 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
+      // globPatterns below already precaches the manifest and all icons
+      includeManifest: false,
+      includeManifestIcons: false,
       manifest: {
         name: 'Walk Cycle',
         short_name: 'WalkCycle',
@@ -56,7 +58,7 @@ export default defineConfig({
           },
         ],
       },
-      workbox: {
+      generateSW: {
         globPatterns: ['**/*.{js,css,html,svg,png,ico,webmanifest}'],
         navigateFallback: 'index.html',
       },

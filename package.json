@@ -20,14 +20,15 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@stylistic/eslint-plugin": "^6.0.1",
+    "@unplugin-pwa/vite": "^0.0.12",
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.15.0",
     "eslint-plugin-sonarjs": "^4.2.3",
     "fake-indexeddb": "^6.2.8",
     "globals": "^17.14.0",
     "jsdom": "^31.0.1",
+    "magicast": "^0.5.5",
     "vite": "^8.3.8",
-    "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.0.3"
   },
   "license": "ISC"
