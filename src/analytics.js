@@ -236,12 +236,11 @@ export function formatLive(ms) {
   const h = Math.floor(totalSec / 3600);
   const m = Math.floor((totalSec % 3600) / 60);
   const s = totalSec % 60;
-  const remainingMs = validMs % 1000;
   const pad = n => String(n).padStart(2, '0');
   if (h > 0) {
     return `${h}:${pad(m)}:${pad(s)}`;
   }
-  return `${pad(m)}:${pad(s)}:${pad(remainingMs)}`;
+  return `${pad(m)}:${pad(s)}`;
 }
 
 /**
